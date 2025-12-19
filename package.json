@@ -1,0 +1,33 @@
+{
+  "name": "job-application-automation",
+  "version": "1.0.0",
+  "description": "Automated job application system for multiple platforms",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:instahyre": "node src/index.js --platform=instahyre",
+    "clear-auth": "rm -rf .auth/ && echo 'Authentication state cleared. Run npm start to login again.'",
+    "clear-auth:instahyre": "rm -f .auth/instahyre.json && echo 'Instahyre authentication cleared.'",
+    "test": "echo \"Tests not yet implemented\" && exit 0"
+  },
+  "keywords": [
+    "job-automation",
+    "playwright",
+    "instahyre",
+    "naukri",
+    "wellfound"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "exceljs": "^4.4.0",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

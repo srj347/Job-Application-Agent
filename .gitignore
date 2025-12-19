@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment
+.env
+
+# Data
+data/*.xlsx
+!data/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Browser artifacts
+.auth/
+test-results/
+playwright-report/
+
+# Screenshots
+screenshots/
+
+# Debug files
+debug/
+
+# OS
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
